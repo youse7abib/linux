@@ -40,7 +40,7 @@ Each folder contains curated resources, tools, guides, and practice materials re
 
 If you want to study cybersecurity seriously and follow a long-term roadmap, feel free to contact me for guidance and learning recommendations.
 
-Contact: `+201002504867` || `yousef7abib2008@gmail.com`
+Contact: `@yousef_7abib8` || `yousef7abib2008@gmail.com`
 
 ---
 
